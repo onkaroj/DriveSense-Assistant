@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriveSense India - AI Car Subscription Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="container" style="padding: var(--space-24) var(--space-16);">
+        <div class="flex justify-between items-center">
+            <div>
+                <h1 style="margin: 0; font-size: var(--font-size-3xl); font-weight: var(--font-weight-bold); color: var(--color-primary);">DriveSense India</h1>
+                <p style="margin: var(--space-4) 0 0 0; color: var(--color-text-secondary); font-size: var(--font-size-sm);">AI-Powered Car Subscription Platform</p>
+            </div>
+            <button class="btn btn--primary" id="connectAdvisor">Connect with Advisor</button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container" style="padding: var(--space-32) var(--space-16);">
+        <!-- Hero Section -->
+        <section style="text-align: center; margin-bottom: var(--space-32);">
+            <h2 style="font-size: var(--font-size-4xl); margin: 0 0 var(--space-16) 0; color: var(--color-text);">Find Your Perfect Car Subscription</h2>
+            <p style="font-size: var(--font-size-lg); color: var(--color-text-secondary); margin: 0 0 var(--space-24) 0; max-width: 600px; margin-left: auto; margin-right: auto;">Zero down payment • Comprehensive insurance • 24x7 support • All-inclusive monthly plans</p>
+        </section>
+
+        <!-- AI Chat Interface -->
+        <section class="card" style="margin-bottom: var(--space-32);">
+            <div class="card__body">
+                <div style="display: flex; align-items: center; gap: var(--space-12); margin-bottom: var(--space-20);">
+                    <div style="width: 48px; height: 48px; background: linear-gradient(45deg, var(--color-primary), var(--color-teal-600)); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--color-btn-primary-text); font-weight: var(--font-weight-bold);">AI</div>
+                    <div>
+                        <h3 style="margin: 0; font-size: var(--font-size-xl); color: var(--color-text);">AI Car Consultant</h3>
+                        <p style="margin: var(--space-4) 0 0 0; color: var(--color-text-secondary); font-size: var(--font-size-sm);">Powered by advanced AI • Real-time assistance</p>
+                    </div>
+                </div>
+                
+                <div class="chat-container">
+                    <div class="chat-messages" id="chatMessages">
+                        <div class="message ai-message">
+                            <div class="message-avatar">AI</div>
+                            <div class="message-content">
+                                <p>Hello! Welcome to DriveSense India. I'm here to help you find the perfect car subscription. To get started, could you tell me your budget range and which city you're in?</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="chat-input-container">
+                        <div style="display: flex; gap: var(--space-8); margin-bottom: var(--space-12);">
+                            <input type="text" id="chatInput" class="form-control" placeholder="Type your message here..." style="flex: 1;">
+                            <button id="sendMessage" class="btn btn--primary" style="padding: var(--space-12);">Send</button>
+                        </div>
+                        
+                        <div class="quick-actions" id="quickActions">
+                            <button class="quick-btn" data-message="hi">👋 Hi</button>
+                            <button class="quick-btn" data-message="my budget is 20000 per month">💰 ₹20,000/month</button>
+                            <button class="quick-btn" data-message="I need a family car">👨‍👩‍👧‍👦 Family Car</button>
+                            <button class="quick-btn" data-message="fuel efficient cars">⛽ Fuel Efficient</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Car Recommendations (Hidden Initially) -->
+        <section class="card hidden" id="carRecommendations">
+            <div class="card__body">
+                <h3 style="margin: 0 0 var(--space-20) 0; text-align: center; color: var(--color-text);">Recommended Cars for You</h3>
+                <div class="car-grid" id="carGrid">
+                    <!-- Car cards will be dynamically generated -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Calculator (Hidden Initially) -->
+        <section class="card hidden" id="pricingCalculator">
+            <div class="card__body">
+                <h3 style="margin: 0 0 var(--space-20) 0; text-align: center; color: var(--color-text);">Calculate Your Subscription</h3>
+                
+                <div id="selectedCarInfo" style="background: var(--color-bg-1); padding: var(--space-16); border-radius: var(--radius-base); margin-bottom: var(--space-20);">
+                    <p style="margin: 0; color: var(--color-text-secondary); text-align: center;">Select a car to see detailed pricing</p>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-16); margin-bottom: var(--space-20);">
+                    <div class="form-group">
+                        <label class="form-label">City</label>
+                        <select id="citySelector" class="form-control">
+                            <option value="">Choose your city</option>
+                            <option value="Bengaluru,Karnataka">Bengaluru, Karnataka</option>
+                            <option value="Mumbai,Maharashtra">Mumbai, Maharashtra</option>
+                            <option value="Delhi,Delhi">Delhi, Delhi</option>
+                            <option value="Chennai,Tamil Nadu">Chennai, Tamil Nadu</option>
+                            <option value="Hyderabad,Telangana">Hyderabad, Telangana</option>
+                            <option value="Pune,Maharashtra">Pune, Maharashtra</option>
+                            <option value="Ahmedabad,Gujarat">Ahmedabad, Gujarat</option>
+                            <option value="Kolkata,West Bengal">Kolkata, West Bengal</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Subscription Duration</label>
+                        <select id="tenureSelector" class="form-control">
+                            <option value="12">12 months</option>
+                            <option value="24" selected>24 months</option>
+                            <option value="36">36 months</option>
+                            <option value="48">48 months</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div id="pricingBreakdown" style="background: var(--color-bg-2); padding: var(--space-20); border-radius: var(--radius-base); border: 1px solid var(--color-border);">
+                    <p style="margin: 0; color: var(--color-text-secondary); text-align: center; font-style: italic;">Select a car and city to view detailed pricing breakdown</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lead Modal -->
+    <div class="modal hidden" id="leadModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-20);">
+                <h3 style="margin: 0; color: var(--color-text);">Connect with Sales Advisor</h3>
+                <button id="modalClose" style="background: none; border: none; font-size: var(--font-size-xl); color: var(--color-text-secondary); cursor: pointer; padding: 0;">&times;</button>
+            </div>
+            
+            <p style="color: var(--color-text-secondary); margin-bottom: var(--space-20);">Our expert will help you finalize your subscription and arrange a test drive.</p>
+            
+            <form id="leadForm">
+                <div class="form-group">
+                    <label class="form-label">Full Name</label>
+                    <input type="text" id="leadName" class="form-control" required>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Mobile Number</label>
+                    <input type="tel" id="leadPhone" class="form-control" pattern="[0-9]{10}" required>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Email Address</label>
+                    <input type="email" id="leadEmail" class="form-control" required>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Preferred Contact Time</label>
+                    <select id="contactTime" class="form-control">
+                        <option value="morning">Morning (9 AM - 12 PM)</option>
+                        <option value="afternoon">Afternoon (12 PM - 5 PM)</option>
+                        <option value="evening">Evening (5 PM - 8 PM)</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="btn btn--primary btn--full-width">Submit Request</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

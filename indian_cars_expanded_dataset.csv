@@ -1,0 +1,36 @@
+model,brand,body_type,fuel_type,ex_showroom_price,mileage_kmpl,safety_rating,key_features,monthly_subscription_min,monthly_subscription_max,engine_size,ground_clearance_mm,length_mm,seating_capacity,price_segment,is_compact,monthly_avg
+Maruti Suzuki Dzire,Maruti Suzuki,Sedan,Petrol/CNG,650000,24.79-25.71,5-star Bharat NCAP,"5-star Safety, CNG Option, Touchscreen",15000,22000,1197cc,163,3995,5,Entry,True,18500.0
+Hyundai Creta,Hyundai,SUV,Petrol/Diesel,1200000,17.4-18.4,5-star GNCAP,"Sunroof, Ventilated Seats, ADAS",28000,42000,1482cc,190,4300,5,Premium,False,35000.0
+Maruti Suzuki Ertiga,Maruti Suzuki,MUV,Petrol/CNG,850000,20.51,4-star GNCAP,"7-seater, CNG Option, Captain Chairs",20000,28000,1462cc,180,4395,7,Mid,False,24000.0
+Maruti Suzuki WagonR,Maruti Suzuki,Hatchback,Petrol/CNG,550000,32.52,2-star GNCAP,"Tall Boy Design, CNG Option, Compact",12000,18000,998cc,170,3655,5,Entry,True,15000.0
+Maruti Suzuki Swift,Maruti Suzuki,Hatchback,Petrol/CNG,600000,22.38-25.75,2-star GNCAP,"Sporty Design, AMT Option, Music System",14000,21000,1197cc,163,3845,5,Entry,True,17500.0
+Maruti Suzuki Brezza,Maruti Suzuki,SUV,Petrol/CNG,850000,19.89-25.51,4-star GNCAP,"Compact SUV, CNG Option, High Ground Clearance",19500,26000,1462cc,198,3995,5,Mid,True,22750.0
+Mahindra Scorpio N,Mahindra,SUV,Petrol/Diesel,1350000,11.5-12.93,5-star GNCAP,"Premium SUV, 6/7-seater, AWD Option",32000,48000,1997cc,200,4662,7,Premium,False,40000.0
+Maruti Suzuki Fronx,Maruti Suzuki,SUV,Petrol,750000,20.01,4-star GNCAP,"Coupe SUV Design, Premium Features",18000,25000,998cc,190,3995,5,Mid,True,21500.0
+Tata Nexon,Tata,SUV,Petrol/Diesel/EV,850000,17.57-21.99,5-star GNCAP,"5-star Safety, EV Option, Connected Tech",20000,28000,1199cc,208,3993,5,Mid,True,24000.0
+Maruti Suzuki Baleno,Maruti Suzuki,Hatchback,Petrol,650000,22.35,3-star GNCAP,"Premium Hatchback, CVT Option",15000,22000,1197cc,170,3990,5,Entry,True,18500.0
+Hyundai i20,Hyundai,Hatchback,Petrol/Diesel,750000,20.25-21.9,3-star GNCAP,"Premium Hatchback, i-Connect Tech",17000,24000,1197cc,170,3995,5,Mid,True,20500.0
+Tata Punch,Tata,SUV,Petrol/CNG/EV,600000,18.82-20.09,5-star GNCAP,"Micro SUV, High Ground Clearance, Safety",14000,20000,1199cc,187,3827,5,Entry,True,17000.0
+Mahindra XUV700,Mahindra,SUV,Petrol/Diesel,1400000,12.1-16.5,5-star GNCAP,"Premium SUV, ADAS, 7-seater",35000,52000,1997cc,200,4695,7,Premium,False,43500.0
+Kia Seltos,Kia,SUV,Petrol/Diesel,1100000,16.8-18.4,3-star GNCAP,"Connected SUV, Premium Features",26000,38000,1497cc,190,4315,5,Mid,False,32000.0
+Hyundai Venue,Hyundai,SUV,Petrol/Diesel,750000,17.52-18.15,4-star GNCAP,"Compact SUV, Blue Link Tech",17500,24000,998cc,165,3995,5,Mid,True,20750.0
+Maruti Suzuki Alto K10,Maruti Suzuki,Hatchback,Petrol/CNG,400000,24.90-33.85,2-star GNCAP,"Entry Level, CNG Option, Affordable",10000,15000,998cc,160,3530,5,Entry,True,12500.0
+Tata Altroz,Tata,Hatchback,Petrol/Diesel,650000,19.05-25.11,5-star GNCAP,"Premium Hatchback, 5-star Safety",15500,22000,1199cc,165,3990,5,Entry,True,18750.0
+Mahindra Bolero,Mahindra,SUV,Diesel,950000,15-16,3-star GNCAP,"Rugged Pickup, Commercial Use",22000,32000,1493cc,180,3995,7,Mid,True,27000.0
+Hyundai Verna,Hyundai,Sedan,Petrol/Diesel,1100000,17.8-18.5,4-star GNCAP,"Premium Sedan, Sunroof, Advanced Features",26000,38000,1497cc,165,4440,5,Mid,False,32000.0
+Maruti Suzuki Ignis,Maruti Suzuki,Hatchback,Petrol,550000,20.89,2-star GNCAP,"Tall Stance, Unique Design",13000,19000,1197cc,180,3700,5,Entry,True,16000.0
+Tata Harrier,Tata,SUV,Petrol/Diesel,1500000,13.6-16.35,4-star GNCAP,"Premium SUV, Panoramic Sunroof",35000,52000,1956cc,205,4598,5,Premium,False,43500.0
+Mahindra XUV300,Mahindra,SUV,Petrol/Diesel,900000,17-20,5-star GNCAP,"Compact SUV, Sunroof, Premium Features",21000,30000,1197cc,180,3995,5,Mid,True,25500.0
+Kia Sonet,Kia,SUV,Petrol/Diesel,800000,18.4-18.7,3-star GNCAP,"Compact SUV, Connected Features",19000,27000,998cc,211,3995,5,Mid,True,23000.0
+Hyundai Grand i10 Nios,Hyundai,Hatchback,Petrol/CNG,550000,20.7-25.8,2-star GNCAP,"Premium Hatchback, Blue Link",13000,19000,1197cc,165,3805,5,Entry,True,16000.0
+Maruti Suzuki S-Presso,Maruti Suzuki,Hatchback,Petrol/CNG,450000,21.7-34.73,1-star GNCAP,"Entry SUV, CNG Option, Affordable",11000,16000,998cc,160,3565,5,Entry,True,13500.0
+Toyota Innova Crysta,Toyota,MUV,Diesel,1850000,11.25-15.6,5-star GNCAP,"Premium MUV, 7/8-seater, Captain Chairs",42000,58000,2393cc,178,4735,8,Premium,False,50000.0
+Honda City,Honda,Sedan,Petrol/Diesel,1200000,17.8-18.4,4-star GNCAP,"Premium Sedan, Advanced Safety",28000,40000,1497cc,165,4549,5,Premium,False,34000.0
+Skoda Kushaq,Skoda,SUV,Petrol/Diesel,1200000,18.09-19.2,5-star GNCAP,"Premium SUV, European Engineering",28000,40000,1498cc,188,4225,5,Premium,False,34000.0
+Volkswagen Taigun,Volkswagen,SUV,Petrol/Diesel,1300000,18.1-18.5,5-star GNCAP,"Premium SUV, European Technology",30000,45000,1498cc,188,4225,5,Premium,False,37500.0
+Mahindra Thar,Mahindra,SUV,Petrol/Diesel,1400000,9.5-15.2,4-star GNCAP,"Iconic Off-roader, Convertible Top",32000,48000,2184cc,226,3985,5,Premium,True,40000.0
+Tata Safari,Tata,SUV,Petrol/Diesel,1600000,13.9-16.35,5-star GNCAP,"Premium SUV, 7-seater, Safari Lifestyle",38000,55000,1956cc,200,4661,7,Premium,False,46500.0
+MG Hector,MG,SUV,Petrol/Diesel,1300000,14.13-16.5,3-star GNCAP,"Connected SUV, Large Touchscreen",32000,48000,1956cc,190,4716,5,Premium,False,40000.0
+Mahindra Scorpio Classic,Mahindra,SUV,Petrol/Diesel,1200000,12.1-13.9,4-star GNCAP,"Rugged SUV, Adventure Ready",28000,40000,1997cc,200,4456,7,Premium,False,34000.0
+Renault Kwid,Renault,Hatchback,Petrol,450000,22.3-23,1-star GNCAP,"Entry Level, Affordable, Compact",10500,16000,999cc,184,3679,5,Entry,True,13250.0
+Nissan Magnite,Nissan,SUV,Petrol/Diesel,650000,19.5-20.0,4-star GNCAP,"Compact SUV, Connected Features",15000,22000,999cc,205,3994,5,Entry,True,18500.0
